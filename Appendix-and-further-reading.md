@@ -1,4 +1,5 @@
-# Appendix and further reading
+**NOTE: This page is under construction**
+# Appendix and further reading 
 
 ## Why Equity Centered Design?
 - “Design Thinking, as it is frequently employed today, actively marginalizes many groups of people by eliminating their voices unless those voices are collected and mediated through the lens of those in positions of power who know little of their experience.” - Design has an empathy problem: white men can’t design for everyone, by Jesse Weave
