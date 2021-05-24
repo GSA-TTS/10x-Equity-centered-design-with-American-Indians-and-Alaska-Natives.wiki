@@ -1,6 +1,6 @@
-“In government, good design serves everyone within an agency’s mandate. To do this, we promote diversity and inclusion throughout our research and design processes by accounting for everyone our decisions affect. Having a team with varied life experience — particularly around issues of accessibility and technology usage — helps us create more accessible, usable products and services.” - from the 18F ux guide 
+# Intro - Why Equity Centered Design?
+_“In government, good design serves everyone within an agency’s mandate. To do this, we promote diversity and inclusion throughout our research and design processes by accounting for everyone our decisions affect. Having a team with varied life experience — particularly around issues of accessibility and technology usage — helps us create more accessible, usable products and services.”_- from the 18F ux guide 
 
-## Intro - Why Equity Centered Design?
 
 UX design narratives are shaped by the design team and not the community. UX design does not build trust between the design team and the community. UX design risks re-traumatising the community it seeks to help. 
 
