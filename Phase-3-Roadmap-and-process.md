@@ -1,15 +1,6 @@
-Welcome to the Equity-centered-design-with-American-Indians-and-Alaskan-Natives-10x wiki!
+![Phase 3  roadmap](https://github.com/18F/Equity-centered-design-with-American-Indians-and-Alaska-Natives-10x/blob/main/Equity-centered%20Design%20Phase%203%20Roadmap.png)
 
-Resources
-* Facilitation Practice guide
-* Engaging communities with respect
-* Equity assessment questions for teams
-* Example - Design Principles for Equitable Government Design
-* Example - Informed Consent Guide
-* Definitions and context
-* Topical articles and papers
-
-Phase 2 draft guidance: 
+Phase 3 draft guidance: 
 1. Reflect and recruit. Agency team does Bias and Power mapping workshop. AI/AN recruitment, plan for compensation.
 2. Introduce and align team. Federal and AI/AN team gets to know each other and align on goals, values, process, success metrics and plan for end of the engagement from the start.
 3. Co-design sprints. Collaborate closely from all steps of planning, goal settings, co-designing and report out to AI/AN community.
