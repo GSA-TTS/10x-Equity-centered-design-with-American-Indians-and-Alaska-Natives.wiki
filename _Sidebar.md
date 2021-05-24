@@ -1,4 +1,4 @@
-> [Phase 3 roadmap and process](https://github.com/18F/Equity-centered-design-with-American-Indians-and-Alaska-Natives-10x/wiki)
+> [Phase 3 Process and Roadmap](https://github.com/18F/Equity-centered-design-with-American-Indians-and-Alaska-Natives-10x/wiki)
 
 > Facilitation Practice Guide 
 - [Version 1](https://github.com/18F/Equity-centered-design-with-American-Indians-and-Alaska-Natives-10x/wiki/ECD-Facilitation-process-Version-1)
