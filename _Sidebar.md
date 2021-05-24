@@ -4,7 +4,7 @@
 - [Intro - Why Equity Centered Design?](https://github.com/18F/Equity-centered-design-with-American-Indians-and-Alaska-Natives-10x/wiki/ECD-Facilitation-process-Version-1)
 - [1 - Self reflect before engaging](https://github.com/18F/Equity-centered-design-with-American-Indians-and-Alaska-Natives-10x/wiki/1---Self-reflect-before-engaging)
 - [2 - Recruit community partners](https://github.com/18F/Equity-centered-design-with-American-Indians-and-Alaska-Natives-10x/wiki/2---Recruit-community-partners)
-- [3 - Set collaboration principles]()
+- [3 - Set collaboration principles](https://github.com/18F/Equity-centered-design-with-American-Indians-and-Alaska-Natives-10x/wiki/_new)
 - [4 - Co-design]()
 - [5 - Share stories in progress]() 
 - [6 - Evaluate and adjust collaboration]() 
