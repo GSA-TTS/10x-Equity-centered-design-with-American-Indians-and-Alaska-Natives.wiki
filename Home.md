@@ -1,4 +1,7 @@
 # Phase 3 process 
+Follow Version 1 - [Facilitation Practice Guide](https://github.com/18F/Equity-centered-design-with-American-Indians-and-Alaska-Natives-10x/wiki/ECD-Facilitation-process-Version-1). Edit and add content as collaboration progresses.  
+
+### Process steps
 1. **Reflect and recruit**. Agency team does Bias and Power mapping workshop. AI/AN recruitment, plan for compensation.
 2. **Introduce and align team**. Federal and AI/AN team gets to know each other and align on goals, values, process, success metrics and plan for end of the engagement from the start.
 3. **Co-design sprints**. Collaborate closely from all steps of planning, goal settings, co-designing and report out to AI/AN community.
