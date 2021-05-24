@@ -9,7 +9,7 @@
 - [5 - Share stories in progress](https://github.com/18F/Equity-centered-design-with-American-Indians-and-Alaska-Natives-10x/wiki/_new) 
 - [6 - Evaluate and adjust collaboration](https://github.com/18F/Equity-centered-design-with-American-Indians-and-Alaska-Natives-10x/wiki/_new) 
 - [7 - Continue to develop relationships](https://github.com/18F/Equity-centered-design-with-American-Indians-and-Alaska-Natives-10x/wiki/7---Continue-to-develop-relationships)
-- [Appendix and Further reading]()
+- [Appendix and Further reading](https://github.com/18F/Equity-centered-design-with-American-Indians-and-Alaska-Natives-10x/wiki/Appendix-and-further-reading)
 
 
 > More Resources
