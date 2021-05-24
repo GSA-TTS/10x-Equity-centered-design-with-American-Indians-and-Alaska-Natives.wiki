@@ -6,7 +6,7 @@
 - [2 - Recruit community partners](https://github.com/18F/Equity-centered-design-with-American-Indians-and-Alaska-Natives-10x/wiki/2---Recruit-community-partners)
 - [3 - Set collaboration principles](https://github.com/18F/Equity-centered-design-with-American-Indians-and-Alaska-Natives-10x/wiki/_new)
 - [4 - Co-design](https://github.com/18F/Equity-centered-design-with-American-Indians-and-Alaska-Natives-10x/wiki/_new)
-- [5 - Share stories in progress]() 
+- [5 - Share stories in progress](https://github.com/18F/Equity-centered-design-with-American-Indians-and-Alaska-Natives-10x/wiki/_new) 
 - [6 - Evaluate and adjust collaboration]() 
 - [7 - Continue to develop relationships]()
 - [Appendix and Further reading]()
