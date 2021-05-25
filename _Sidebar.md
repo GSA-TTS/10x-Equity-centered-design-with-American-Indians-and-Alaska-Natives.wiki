@@ -14,7 +14,7 @@
 
 > More Resources
 - [Engaging communities with respect](https://github.com/18F/Equity-centered-design-with-American-Indians-and-Alaska-Natives-10x/wiki/Considerations-for-engaging-communities-with-respect)
-- [Definitions and context]()
+- [Definitions and context - download](https://github.com/18F/Equity-centered-design-with-American-Indians-and-Alaska-Natives-10x/blob/main/Definitions%20and%20treaties.pdf)
 - [Topical articles and papers]()
 - [Equity assessment questions for teams]()
 - [Example - Design Principles for Equitable Government Design]()
