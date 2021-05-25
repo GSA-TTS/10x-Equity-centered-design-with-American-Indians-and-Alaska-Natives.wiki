@@ -1,3 +1,4 @@
+[< previous](https://github.com/18F/Equity-centered-design-with-American-Indians-and-Alaska-Natives-10x/wiki/Intro-Why-Equity-Centered-Design%3F)
 # 1 - Self reflect before engaging
 You bring to your work unintentional biases and assumptions that underlie your perspective and need to be recognized to understand how to equitably engage with a community. 
 
@@ -20,3 +21,5 @@ Discuss with your team where power sits in a project to consider if the balance 
 - (Educating for a Change, p. 87) 
 - [Equity-Centered Community Design Field guide](https://www.creativereactionlab.com/our-approach), by [Creative Reaction Lab](https://www.creativereactionlab.com/about) is a great guide for collaborating with communities and has an activity called “All That Power” with a list of self reflection questions about individual power with a system
 - [The Ethical Researcher’s Checklist](https://docs.google.com/document/d/1107r9r6d-2-4MwRZX6eiZbMi1LuClOB2sZ88KcQP9ME/edit?usp=sharing) by Alba Villamil is a thorough guide to assessing the ethics of a design engagement.
+
+[Next >](https://github.com/18F/Equity-centered-design-with-American-Indians-and-Alaska-Natives-10x/wiki/2---Recruit-community-partners)
