@@ -4,10 +4,10 @@
 - [Intro - Why Equity Centered Design?](https://github.com/18F/Equity-centered-design-with-American-Indians-and-Alaska-Natives-10x/wiki/V.1-Intro-Why-Equity-Centered-Design%3F)
 - [1 - Self reflect before engaging](https://github.com/18F/Equity-centered-design-with-American-Indians-and-Alaska-Natives-10x/wiki/1---Self-reflect-before-engaging)
 - [2 - Recruit community partners](https://github.com/18F/Equity-centered-design-with-American-Indians-and-Alaska-Natives-10x/wiki/2---Recruit-community-partners)
-- [3 - Set collaboration principles](https://github.com/18F/Equity-centered-design-with-American-Indians-and-Alaska-Natives-10x/wiki/_new)
+- [3 - Set collaboration principles](https://github.com/18F/Equity-centered-design-with-American-Indians-and-Alaska-Natives-10x/wiki/3---Set-collaboration-principles)
 - [4 - Co-design](https://github.com/18F/Equity-centered-design-with-American-Indians-and-Alaska-Natives-10x/wiki/_new)
-- [5 - Share stories in progress](https://github.com/18F/Equity-centered-design-with-American-Indians-and-Alaska-Natives-10x/wiki/_new) 
-- [6 - Evaluate and adjust collaboration](https://github.com/18F/Equity-centered-design-with-American-Indians-and-Alaska-Natives-10x/wiki/_new) 
+- [5 - Share stories in progress](https://github.com/18F/Equity-centered-design-with-American-Indians-and-Alaska-Natives-10x/wiki/4---Co-design) 
+- [6 - Evaluate and adjust collaboration](https://github.com/18F/Equity-centered-design-with-American-Indians-and-Alaska-Natives-10x/wiki/6--- Evaluate-and-adjust-collaboration) 
 - [7 - Continue to develop relationships](https://github.com/18F/Equity-centered-design-with-American-Indians-and-Alaska-Natives-10x/wiki/7---Continue-to-develop-relationships)
 - [Appendix and Further reading](https://github.com/18F/Equity-centered-design-with-American-Indians-and-Alaska-Natives-10x/wiki/Appendix-and-further-reading)
 
