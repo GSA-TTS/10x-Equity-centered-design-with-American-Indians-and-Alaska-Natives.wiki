@@ -1,7 +1,7 @@
 > [Phase 3 Process and Roadmap](https://github.com/18F/Equity-centered-design-with-American-Indians-and-Alaska-Natives-10x/wiki)
 
 > Facilitation Practice Guide Version 1
-- [Intro - Why Equity Centered Design?](https://github.com/18F/Equity-centered-design-with-American-Indians-and-Alaska-Natives-10x/wiki/V.1-Intro-Why-Equity-Centered-Design%3F)
+- [Intro - Why Equity Centered Design?](https://github.com/18F/Equity-centered-design-with-American-Indians-and-Alaska-Natives-10x/wiki/Intro-Why-Equity-Centered-Design%3F)
 - [1 - Self reflect before engaging](https://github.com/18F/Equity-centered-design-with-American-Indians-and-Alaska-Natives-10x/wiki/1---Self-reflect-before-engaging)
 - [2 - Recruit community partners](https://github.com/18F/Equity-centered-design-with-American-Indians-and-Alaska-Natives-10x/wiki/2---Recruit-community-partners)
 - [3 - Set collaboration principles](https://github.com/18F/Equity-centered-design-with-American-Indians-and-Alaska-Natives-10x/wiki/3---Set-collaboration-principles)
