@@ -4,9 +4,6 @@ _“Groups that comprise people with diverse perspectives excel in decision-maki
 ## Using words with care 
 People may have different definitions for the same idea or use the same word to mean different things which will need to be sorted out to gain alignment or at least that it's understood that one word might mean multiple things\. Avoid acronyms and jargon and use plain language and make sure everyone is clear on what is meant.
 
-## Facilitation 
-The relationship between the federal government and community experiencing inequity needs to be facilitated to create a safe space for sharing concerns, goals and setting the agenda of the co-design process. There are many methods for planning and running meetings that are collaborative and balance power.
-
 ### Conversation methods 
 - [Liberating structures principles](https://www.liberatingstructures.com/principles/) 
 - [Fishbowl conversations](https://www.liberatingstructures.com/principles/)
@@ -31,17 +28,14 @@ This is the tactical way that people will work together. When and where will mee
 - The [Code of Ethics and Integrity Guidelines](https://iwri.org/resource/code-of-ethics-integrity-template/) by National Congress of American Indians (NCAI) and the Indigenous Wellness Research Institute include “Project Values/Principles” that do a great job of outline a process for an equal partnership that benefits the community as well as researchers. 
 - [Research for Organizing](http://www.researchfororganizing.org/). A Toolkit for Participatory Action Research from TakeRoot Justice
 
-## Aligning on process
-One way to start this might be a hopes and fears exercise 
-
 ### Data access/collection
 All projects involve collecting and using data. It's important to determine who collects the data and how, where the data will live and who has access to the data, among other important questions about the data livecycle. A good example of data management principles by an Indigenous group are the [Principles of Māori Data Sovereignty](https://irp-cdn.multiscreensite.com/9614ecbe/files/uploaded/Civic_User_Testing_Network_Charter_August_17_2020.pdf) , by the Māori Data Sovereignty Network in New Zealand.
 
 ## Align on goals and success 
 Teams will work together to determine strategy, based on project, timeline, and budget. Projects in the Federal government have some existing system or implement law/mandate. All projects work within constraints. Some common ones include; budget constraints, timeline, internal stakeholders goals. If you and your team decide they want to pursue Equity Centered Design they will need to invest in it just like any goal. Make sure the goals of the community become project goals alongside the goals federal stakeholders or the team wants to pursue. Be explicit about the nature of ability to change (e.g., not having ability to change policy, the outcome may be potentially disappointing, the project timelines, etc.)
-### Activities to define the importance of goals 
-MoSCoW 
-- Must have / Should have / Could have /  Won’t have
+
+### Goal defining activities 
+- MoSCoW. Must have / Should have / Could have /  Won’t have
 Scope the “must have” and “could have” goals 
 - Prioritize goals on an impact matrix or dot voting. Weigh impact and longevity of a thing to how quick a win it is prioritize impact to marginalized groups
 
@@ -52,9 +46,9 @@ Determining how it’s going to go and plan for the close from the start. Measur
 
 Follow protocols set in place by Tribal governments to protect their citizens and prepare accordingly (IRB or other outline documents). Understand what concerns Tribal Leaders have already brought to agencies. 
 ### Systems to protect tribal entities in the design research process
-Tribal sovereignty & Data sovereignty -  “Decolonizing data means that the community itself is the one determining what is the information they want us to gather.”- [Abigail Echo-Hawk on the art and science of 'decolonizing data'](https://crosscut.com/2019/05/abigail-echo-hawk-art-and-science-decolonizing-data), by Manola Secaira
+**Tribal sovereignty & Data sovereignty** -  “Decolonizing data means that the community itself is the one determining what is the information they want us to gather.”- [Abigail Echo-Hawk on the art and science of 'decolonizing data'](https://crosscut.com/2019/05/abigail-echo-hawk-art-and-science-decolonizing-data), by Manola Secaira
 
-Trust Responsibility - The federal Indian trust responsibility is also a legally enforceable fiduciary obligation on the part of the United States to protect tribal treaty rights, lands, assets, and resources, as well as a duty to carry out the mandates of federal law with respect to American Indian and Alaska Native tribes and villages.
+**Trust Responsibility** - The federal Indian trust responsibility is also a legally enforceable fiduciary obligation on the part of the United States to protect tribal treaty rights, lands, assets, and resources, as well as a duty to carry out the mandates of federal law with respect to American Indian and Alaska Native tribes and villages.
 
 ### Indigenous Led Research Practices
 The Code of Ethics and Integrity Guidelines by National Congress of American Indians (NCAI) and the Indigenous Wellness Research Institute include “Research committee” and “Tribe committee” for potential roles and responsibilities outlined below. AI/AN communities should carefully regulate research projects throughout all phases: 
