@@ -10,7 +10,7 @@
 ### Tools for running design activities
 - [18F UX Guide](https://ux-guide.18f.gov/) - The 18F user experience (UX) designers join cross-functional teams to improve interactions between government agencies and the people they serve. The 18F UX Guide helps us get this job done. It’s a starting point for UX design at 18F: doing it, discussing it, and ensuring it’s done to a consistent level of quality.
 - [18F Methods](https://methods.18f.gov/) - The 18F Methods are a collection of tools that describe how our teams put human-centered design into practice. These cards are focused on design in the context of digital services, but can be adapted to non-technical design projects as well.
-- [The [frog Collective Action Toolkit](https://www.frogdesign.com/designmind/the-collective-action-toolkit-quick-start-guide)
+- [Collective Action Toolkit](https://www.frogdesign.com/designmind/the-collective-action-toolkit-quick-start-guide) by frog design
 - [Field Guide: Equity-Centered Community Design](https://www.creativereactionlab.com/store/p/field-guide-equity-centered-community-design) by Creative Reaction Lab
 
 ### Debriefing 
