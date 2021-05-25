@@ -1,3 +1,4 @@
+[< Previous](https://github.com/18F/Equity-centered-design-with-American-Indians-and-Alaska-Natives-10x/wiki/2---Recruit-community-partners) 
 # 3 - Set collaboration principles
 _“Groups that comprise people with diverse perspectives excel in decision-making, innovation.”_ - Inclusive Design: An Overview of Current Thinking By Neha Dhoundiyal, August 26, 2019 ([UX matters article](https://www.uxmatters.com/mt/archives/2019/08/inclusive-design-an-overview-of-current-thinking.php))
 
@@ -63,3 +64,5 @@ The Code of Ethics and Integrity Guidelines by National Congress of American Ind
 ### Engagement principles for working with the community 
 - [Steps for Conducting Research and Evaluation in Native Communities.], SAMHSA Native American Center for Excellence (NACE). (2010). (https://www.samhsa.gov/sites/default/files/nace-steps-conducting-research-evaluation-native-communities.pdf)
 - [Guiding Principles for Conducting Research with Native American Communities](https://hsc.unm.edu/vision2020/common/docs/guiding_principles_research_native_communities2012.pdf)
+
+[Next >](https://github.com/18F/Equity-centered-design-with-American-Indians-and-Alaska-Natives-10x/wiki/4---Co-design)
