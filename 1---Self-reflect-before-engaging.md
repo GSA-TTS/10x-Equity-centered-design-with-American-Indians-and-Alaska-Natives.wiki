@@ -1,8 +1,11 @@
 # 1 - Self reflect before engaging
 You bring to your work unintentional biases and assumptions that underlie your perspective and need to be recognized to understand how to equitably engage with a community. 
-You are the government 
 
+##You are the government 
 If you are representing the Federal government, you are part of the history, harm and inequity that exists between the government and beneficiaries of government services regardless if you had anything to do with them or if today is your first day in government. Awareness of history and current relationships between the government and users or beneficiaries of a federal service and any tension that might impact how you are perceived when engaging with people.
+
+### Show up with transparency and humility
+Be explicit about the nature of your project, the identified scope from federal stakeholders, what opportunities for change have been identified, which are possible but not promised. Be explicit about your role in the federal government, what power you have and what power you can share with community partners. Transparency and accountability over time are good ways to increase trust. Practice humility, listen, and learn. If you do cause offense, acknowledge and apologize. 
 
 ## Addressing Bias 
 Individually, each team member should review common biases using 18Fs Bias page  and consider how their background, role on the project or in the agency impact the perspective they bring to the work. If the team is comfortable doing so you might create a collective document of the team's backgrounds and experiences related to the project subject area. This way you can identify whose perspectives need to be included to create a better understanding of the problem the team is working on and hypotheses on how to address it. 
