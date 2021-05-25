@@ -1,3 +1,4 @@
+[< Previous](https://github.com/18F/Equity-centered-design-with-American-Indians-and-Alaska-Natives-10x/wiki/4---Co-design)
 # 5 - Share stories in progress
 
 ## Synthesis 
@@ -5,3 +6,5 @@ Involve your partners and stakeholders in the synthesis process. Stakeholders co
 
 ## Storytelling
 Data can tell different stories. It's important for those who are experiencing inequity to be involved in crafting the stories the data tells. 
+
+[Next >](https://github.com/18F/Equity-centered-design-with-American-Indians-and-Alaska-Natives-10x/wiki/6---Evaluate-and-adjust-collaboration)
