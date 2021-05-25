@@ -1,3 +1,4 @@
+[< Previous](https://github.com/18F/Equity-centered-design-with-American-Indians-and-Alaska-Natives-10x/wiki/5---Share-stories-in-progress)
 # 6 - Evaluate and adjust collaboration 
 
 ## Make space to pause
@@ -13,3 +14,5 @@ Change requires doing things differently, which might mean admitting you are cur
 - What should we keep doing? 
 - What should we stop doing? 
 - What should we try?
+
+[Next >](https://github.com/18F/Equity-centered-design-with-American-Indians-and-Alaska-Natives-10x/wiki/7---Continue-to-develop-relationships)
