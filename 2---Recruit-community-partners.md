@@ -1,3 +1,4 @@
+[< Previous](https://github.com/18F/Equity-centered-design-with-American-Indians-and-Alaska-Natives-10x/wiki/1---Self-reflect-before-engaging)
 # 2 - Recruit community partners
 
 ## Who to recruit 
@@ -11,3 +12,5 @@ Remove barriers to participation. This might mean accommodating barriers to part
 
 ## Federal engagement with community partners
 The government engages with communities by collecting feedback from Federal Advisory Committees, under the Federal Advisory Committee Act, or FACA; listening sessions, and public feedback to rulemaking, working groups and for American Indian and Alaskan Natives there are Tribal Consultation sessions. Tribal Consultations and working groups are intended to create a two way dialogue but can end up being listening sessions without reciprocity of exchange or commitment to next steps. These communication sessions are typically set up by the Federal government and not originating in concerns of the community. Moving towards equity means creating a platform for the concerns of the community to be heard and addressed by the government.
+
+[Next >](https://github.com/18F/Equity-centered-design-with-American-Indians-and-Alaska-Natives-10x/wiki/3---Set-collaboration-principles)
