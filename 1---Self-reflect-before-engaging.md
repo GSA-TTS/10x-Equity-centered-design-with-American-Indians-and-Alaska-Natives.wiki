@@ -1,7 +1,7 @@
 # 1 - Self reflect before engaging
 You bring to your work unintentional biases and assumptions that underlie your perspective and need to be recognized to understand how to equitably engage with a community. 
 
-##You are the government 
+## You are the government 
 If you are representing the Federal government, you are part of the history, harm and inequity that exists between the government and beneficiaries of government services regardless if you had anything to do with them or if today is your first day in government. Awareness of history and current relationships between the government and users or beneficiaries of a federal service and any tension that might impact how you are perceived when engaging with people.
 
 ### Show up with transparency and humility
