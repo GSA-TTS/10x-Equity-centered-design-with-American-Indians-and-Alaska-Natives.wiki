@@ -26,3 +26,5 @@ The word Research can have a negative connotation to American Indians and Alaska
 
 ### Consent and recruiting 
 Questions to think about are who can give consent to engage with or collect information from people who are tribal citizens or governments? Is it enough to get approval from Individuals or is it necessary to go through leadership or experts on a subject. What are ways you can engage with American Indians and Alaska Natives that respect existing community efforts, people’s time and autonomy, and that provide value to them?
+
+[Next >](https://github.com/18F/Equity-centered-design-with-American-Indians-and-Alaska-Natives-10x/wiki/1---Self-reflect-before-engaging)
