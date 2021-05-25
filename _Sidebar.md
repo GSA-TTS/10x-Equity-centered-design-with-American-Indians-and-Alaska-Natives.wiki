@@ -16,7 +16,7 @@
 - [Engaging communities with respect](https://github.com/18F/Equity-centered-design-with-American-Indians-and-Alaska-Natives-10x/wiki/Considerations-for-engaging-communities-with-respect)
 - [Definitions and context - download](https://github.com/18F/Equity-centered-design-with-American-Indians-and-Alaska-Natives-10x/blob/main/Definitions%20and%20treaties.pdf)
 - [Topical articles and papers - download](https://github.com/18F/Equity-centered-design-with-American-Indians-and-Alaska-Natives-10x/blob/main/Topical-Papers-and-articles-Review.xlsx)
-- [Equity assessment questions for teams]()
-- [Example - Design Principles for Equitable Government Design]()
-- [Example - Informed Consent Guide]()
+- [Equity assessment questions for teams](https://github.com/18F/Equity-centered-design-with-American-Indians-and-Alaska-Natives-10x/wiki/Equity-assessment-questions-for-teams)
+- [Example - Design Principles for Equitable Government Design](https://github.com/18F/Equity-centered-design-with-American-Indians-and-Alaska-Natives-10x/wiki/Example---Design-Principles-for-Equitable-Government-Design)
+
 
