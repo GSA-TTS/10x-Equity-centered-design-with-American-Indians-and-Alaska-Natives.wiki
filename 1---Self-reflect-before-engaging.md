@@ -13,7 +13,7 @@ Individually, each team member should review common biases using 18Fs Bias page 
 ## Relational and Institutional power
 Power manifests in design projects with access to: resources, time to participate or limited barriers to access, setting the agenda, determining a process to follow, defining priorities and success. Power is not good or bad, it's how it is used that determines its value. Power that is unequally held can lead to inequity. Shared power allows for better discussions and better outcomes and is an equitable practice. 
 
-###Consider - what power dynamics impact the process? 
+### Consider - what power dynamics impact the process? 
 Discuss with your team where power sits in a project to consider if the balance of power can shift to benefit the community more equitably. Here are some resources to support your discussion: 
 
 - “[The ‘Power Flower’](http://lgbtq2stoolkit.learningcommunity.ca/wp/wp-content/uploads/2014/12/flower-power-exercise.pdf) is a tool developed by Canadian social change educators when working with groups to “identify who we are (and who we aren’t) as individuals and as a group in relation to those who wield power in our society.” 
