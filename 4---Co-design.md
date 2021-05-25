@@ -1,3 +1,4 @@
+[< Previous](https://github.com/18F/Equity-centered-design-with-American-Indians-and-Alaska-Natives-10x/wiki/3---Set-collaboration-principles)
 # 4 - Co-design
 
 ## Steps in co-design process
@@ -17,3 +18,5 @@
 Debriefing is also a time for the team to discuss how a session might have impacted them in case the topic might have brought up difficult or complex feelings. Making space for the team to share and process how they are impacted by the research allows the team to be emotionally centered and know if/when they need a break. 
 Did the session bring up anything difficult that you want to share with the team? 
 Does anyone need a break? 
+
+[Next >](https://github.com/18F/Equity-centered-design-with-American-Indians-and-Alaska-Natives-10x/wiki/5---Share-stories-in-progress)
