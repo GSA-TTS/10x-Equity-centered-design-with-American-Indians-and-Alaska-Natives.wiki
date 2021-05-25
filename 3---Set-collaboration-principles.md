@@ -10,9 +10,9 @@ People may have different definitions for the same idea or use the same word to 
 
 # Steps to building collaboration and should be their own conversation
 - Get to know each other   
-- Align on a values   
-- Align on process
-- Align on goals and success. 
+- Align on a values/principles  
+- Align on process and data handling
+- Align on goals and success
 
 ## Get to know each other
 Start out by holding a meeting dedicated to understanding everyone's background and perspectives without the burden of accomplishing project goals. One way to start is by everyone saying something about themselves or doing an icebreaker activity. Make sure most of the time is dedicated to giving the floor to community partners to tell the federal partners about their experiences and backgrounds and previous interactions with the government.   
@@ -20,7 +20,7 @@ Start out by holding a meeting dedicated to understanding everyone's background 
 ## Align on values/principles 
 As a group, create a collective vision of a successful project or a statement to guide the principles of the collaboration. Some principles Collaboration principles should include power sharing, capacity building and harm reduction. 
 
-## Align on process
+## Align on process and data handling
 This is the tactical way that people will work together. When and where will meetings be held? Who will take notes? How will disagreements be handled? Some process points might include no meetings or decisions should be made without all team members being present. 
 
 ### Examples 
