@@ -2,39 +2,45 @@
 # 3 - Set collaboration principles
 _“Groups that comprise people with diverse perspectives excel in decision-making, innovation.”_ - Inclusive Design: An Overview of Current Thinking By Neha Dhoundiyal, August 26, 2019 ([UX matters article](https://www.uxmatters.com/mt/archives/2019/08/inclusive-design-an-overview-of-current-thinking.php))
 
-## Using words with care 
-People may have different definitions for the same idea or use the same word to mean different things which will need to be sorted out to gain alignment or at least that it's understood that one word might mean multiple things\. Avoid acronyms and jargon and use plain language and make sure everyone is clear on what is meant.
+## Facilitation and conversation methods 
+- Conversations about how to reconcile and align teams with potentially conflicting goals ideally are facilitated by a neutral party. In Phase 3 of this 10x this would be 18F design and product staff who have facilitation experience. 
+- [Liberating structures principles](https://www.liberatingstructures.com/principles/) are useful guide an equal collaboration process
 
-### Conversation methods 
-- [Liberating structures principles](https://www.liberatingstructures.com/principles/) 
-- [Fishbowl conversations](https://www.liberatingstructures.com/principles/)
+### Note: Using words with care 
+People may have different definitions for the same idea or use the same word to mean different things which will need to be sorted out to gain alignment or at least that it's understood that one word might mean multiple things\. Avoid acronyms and jargon and use plain language and make sure everyone is clear on what is meant.
 
 # Steps to building collaboration
 ## Each step should be its own conversation
 - Get to know each other   
-- Align on a values/principles  
+- Align on a values and principles  
 - Align on process and data handling
 - Align on goals and success
 
 ## Get to know each other
 Start out by holding a meeting dedicated to understanding everyone's background and perspectives without the burden of accomplishing project goals. One way to start is by everyone saying something about themselves or doing an icebreaker activity. Make sure most of the time is dedicated to giving the floor to community partners to tell the federal partners about their experiences and backgrounds and previous interactions with the government.   
 
-## Align on values/principles 
+## Align on values and principles 
 As a group, create a collective vision of a successful project or a statement to guide the principles of the collaboration. Some principles Collaboration principles should include power sharing, capacity building and harm reduction. 
 
-## Align on process and data handling
-This is the tactical way that people will work together. When and where will meetings be held? Who will take notes? How will disagreements be handled? Some process points might include no meetings or decisions should be made without all team members being present. 
+### Potential Activities 
+- **[Hopes and Fears](https://methods.18f.gov/discover/hopes-and-fears/)** - To establish a baseline understanding of a group’s expectations and concerns about a project and to give each person an opportunity to voice their perspective
+- **[Design studio](https://methods.18f.gov/discover/design-studio/)** - To create a shared understanding and appreciation of design problems confronting the project team.
+- **[general brainstorming process](https://methods.18f.gov/discover/kj-method/)**, also called the KJ Method - To reach a consensus on priorities of subjective, qualitative data with a group of people. This is especially helpful with larger groups of stakeholders and groups with high risk of disagreement.
 
 ### Examples 
 - [Design Justice network principles](https://designjustice.org/read-the-principles)and Civic User Testing Network Charter ([PDF](https://irp-cdn.multiscreensite.com/9614ecbe/files/uploaded/Civic_User_Testing_Network_Charter_August_17_2020.pdf)) are two examples of centering equity in the design process. 
 - The [Code of Ethics and Integrity Guidelines](https://iwri.org/resource/code-of-ethics-integrity-template/) by National Congress of American Indians (NCAI) and the Indigenous Wellness Research Institute include “Project Values/Principles” that do a great job of outline a process for an equal partnership that benefits the community as well as researchers. 
 - [Research for Organizing](http://www.researchfororganizing.org/). A Toolkit for Participatory Action Research from TakeRoot Justice
 
+## Align on process and data handling
+This is the tactical way that people will work together. When and where will meetings be held? Who will take notes? How will disagreements be handled? Some process points might include no meetings or decisions should be made without all team members being present. 
+
 ### Data access/collection
 All projects involve collecting and using data. It's important to determine who collects the data and how, where the data will live and who has access to the data, among other important questions about the data livecycle. A good example of data management principles by an Indigenous group are the [Principles of Māori Data Sovereignty](https://irp-cdn.multiscreensite.com/9614ecbe/files/uploaded/Civic_User_Testing_Network_Charter_August_17_2020.pdf) , by the Māori Data Sovereignty Network in New Zealand.
 
 ## Align on goals and success 
 Teams will work together to determine strategy, based on project, timeline, and budget. Projects in the Federal government have some existing system or implement law/mandate. All projects work within constraints. Some common ones include; budget constraints, timeline, internal stakeholders goals. If you and your team decide they want to pursue Equity Centered Design they will need to invest in it just like any goal. Make sure the goals of the community become project goals alongside the goals federal stakeholders or the team wants to pursue. Be explicit about the nature of ability to change (e.g., not having ability to change policy, the outcome may be potentially disappointing, the project timelines, etc.)
+
 
 ### Goal defining activities 
 - MoSCoW. Must have / Should have / Could have /  Won’t have
