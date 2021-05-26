@@ -1,4 +1,4 @@
-**NOTE: This page is under construction**
+[< Previous](https://github.com/18F/Equity-centered-design-with-American-Indians-and-Alaska-Natives-10x/wiki/7---Continue-to-develop-relationships)
 # Appendix and further reading 
 
 ## Why Equity Centered Design?
