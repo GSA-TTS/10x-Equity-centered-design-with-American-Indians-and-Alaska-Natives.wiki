@@ -6,8 +6,9 @@ _“Groups that comprise people with diverse perspectives excel in decision-maki
 - Conversations about how to reconcile and align teams with potentially conflicting goals ideally are facilitated by a neutral party. In Phase 3 of this 10x this would be 18F design and product staff who have facilitation experience. 
 - [Liberating structures principles](https://www.liberatingstructures.com/principles/) are useful guide an equal collaboration process
 
-### Note: Using words with care 
-People may have different definitions for the same idea or use the same word to mean different things which will need to be sorted out to gain alignment or at least that it's understood that one word might mean multiple things\. Avoid acronyms and jargon and use plain language and make sure everyone is clear on what is meant.
+### Note: Use words with care 
+- People may have different definitions for the same idea or use the same word to mean different things which will need to be sorted out to gain alignment or at least that it's understood that one word might mean multiple things\. Avoid acronyms and jargon and use plain language and make sure everyone is clear on what is meant.
+- Ask people what they prefer if you are not sure what words they prefer and which ones they see as contentious, especially using words that could be seen as labeling. 
 
 # Steps to building collaboration
 ## Each step should be its own conversation
