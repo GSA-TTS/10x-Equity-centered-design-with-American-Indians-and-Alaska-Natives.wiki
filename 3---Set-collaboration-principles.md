@@ -9,7 +9,8 @@ People may have different definitions for the same idea or use the same word to 
 - [Liberating structures principles](https://www.liberatingstructures.com/principles/) 
 - [Fishbowl conversations](https://www.liberatingstructures.com/principles/)
 
-# Steps to building collaboration and should be their own conversation
+# Steps to building collaboration
+## Each step should be its own conversation
 - Get to know each other   
 - Align on a values/principles  
 - Align on process and data handling
