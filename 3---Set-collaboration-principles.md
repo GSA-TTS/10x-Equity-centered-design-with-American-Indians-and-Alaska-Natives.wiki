@@ -13,7 +13,7 @@ _“Groups that comprise people with diverse perspectives excel in decision-maki
 # Steps to building collaboration
 ## Each step should be its own conversation
 - Get to know each other   
-- Align on a values and principles  
+- Align on values and principles  
 - Align on process and data handling
 - Align on goals and success
 
