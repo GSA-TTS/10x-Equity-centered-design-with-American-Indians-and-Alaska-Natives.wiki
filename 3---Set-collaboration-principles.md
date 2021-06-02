@@ -29,7 +29,7 @@ As a group, create a collective vision of a successful project or a statement to
 - **[general brainstorming process](https://methods.18f.gov/discover/kj-method/)**, also called the KJ Method - To reach a consensus on priorities of subjective, qualitative data with a group of people. This is especially helpful with larger groups of stakeholders and groups with high risk of disagreement.
 
 ### Examples 
-- [Design Justice network principles](https://designjustice.org/read-the-principles)and Civic User Testing Network Charter ([PDF](https://irp-cdn.multiscreensite.com/9614ecbe/files/uploaded/Civic_User_Testing_Network_Charter_August_17_2020.pdf)) are two examples of centering equity in the design process. 
+- [Design Justice network principles](https://designjustice.org/read-the-principles) and Civic User Testing Network Charter ([PDF](https://irp-cdn.multiscreensite.com/9614ecbe/files/uploaded/Civic_User_Testing_Network_Charter_August_17_2020.pdf)) are two examples of centering equity in the design process. 
 - The [Code of Ethics and Integrity Guidelines](https://iwri.org/resource/code-of-ethics-integrity-template/) by National Congress of American Indians (NCAI) and the Indigenous Wellness Research Institute include “Project Values/Principles” that do a great job of outline a process for an equal partnership that benefits the community as well as researchers. 
 - [Research for Organizing](http://www.researchfororganizing.org/). A Toolkit for Participatory Action Research from TakeRoot Justice
 
