@@ -13,8 +13,8 @@
 - who determines what is done, how, and the criteria for success?
 # How might we move towards equity?
 * What would it look like to give information back to communities?
-* What would it look like for co-designing and having people make changes directly with agency partners in long-term community relationships with the ultimate goal of advancing equity?
+* What would it look like for agency to co-design in long-term relationships with communities?
 * What would it look like to compensate people for their lived experience and expertise?
-* How could data collected be used for other interests and making sure we are less extractive of give us information, and it will be good for you.
+* How could data collected be used for other community interests?
 * What would it look like to not be extractive with research?
 
