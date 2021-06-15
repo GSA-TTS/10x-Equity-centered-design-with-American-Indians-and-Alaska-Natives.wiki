@@ -10,6 +10,6 @@ Honor Lived Experiences and Respect Community Capacity
 * Reading a report doesn’t make you an expert in someone else’s experience. Some knowledge you will not have access to by nature of being an outsider. As someone who is not a member of the community you want to learn about, you can’t and are not supposed to know everything. 
 * Talking to one community means you understand one community. The AI/AN experience, is diverse in experiences, culture, treaties and history with the Federal government, capacity for engaging with the government, access to resources and infrastructure, urban and rural - it would be alot like trying to understand 500+ countries. 
 * Designing with Equity requires helping those build capacity so they can equally participate. If people are in crisis mode they might not access to their creativity without first getting them the support and or security they need to be ready to engage. 
-* Underserved communities as resilient. Speak with and write about them in a strengths/assets based way. Do not label them by the problems they may be experiencing. 
+* Underserved communities are resilient. Speak with and write about them in a strengths/assets based way. Do not label them by the problems they may be experiencing. 
 
 
