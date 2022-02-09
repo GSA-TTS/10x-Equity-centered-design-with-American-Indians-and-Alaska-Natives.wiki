@@ -1,5 +1,5 @@
 # Phase 3 process 
-The Phase 3 team will follow the Equity Centered Design Guide [(see sidebar)](https://github.com/18F/Equity-centered-design-with-American-Indians-and-Alaska-Natives-10x/wiki/Intro-Why-Equity-Centered-Design%3F).  
+The Phase 3 team will follow the [Equity Centered Design Guide](https://github.com/18F/Equity-centered-design-with-American-Indians-and-Alaska-Natives-10x/wiki/Intro-Why-Equity-Centered-Design%3F) (see sidebar for more details on the process).  
 
 ### Process steps
 1. **Reflect and recruit**. Agency team does Bias and Power mapping workshop. AI/AN recruitment, plan for compensation.
