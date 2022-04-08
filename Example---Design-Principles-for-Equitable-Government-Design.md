@@ -1,7 +1,7 @@
 [Use this example of Design Principles to co-create your own with your collaborators]
 # Community Driven
 - “Nothing for us, without us”
-- Lead with the needs voiced from the community
+- Lead with the voices from the community
 # Ethical Engaged 
 - Work toward equity in the design process
 - Practice transparency and integrity
