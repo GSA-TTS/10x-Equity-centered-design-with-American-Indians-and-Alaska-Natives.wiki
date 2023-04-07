@@ -1,4 +1,4 @@
-# Phase 3 process 
+# (Proposed) Phase 3 process from outgoing Phase 2 team
 The Phase 3 team will follow the [Equity Centered Design Guide](https://github.com/18F/Equity-centered-design-with-American-Indians-and-Alaska-Natives-10x/wiki/Intro-Why-Equity-Centered-Design%3F) (see sidebar for more details on the process).  
 
 ### Process steps
